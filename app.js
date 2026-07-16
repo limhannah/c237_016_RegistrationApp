@@ -13,7 +13,10 @@ const db = mysql.createConnection({
     host: 'localhost',
     user: 'root',
     password: '',
-    database: 'C237_regapp'
+    database: 'C237_regapp',
+    ssl: {
+        rejectUnauthorized: false
+    }
 });
 // const db = mysql.createConnection({
 //     host: 'c237-hannah-mysql.mysql.database.azure.com',
